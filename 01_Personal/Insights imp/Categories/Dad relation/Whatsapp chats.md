@@ -2,6 +2,12 @@
 keep scooter parked and its keys outside of your room. I need it to get water.
 ```
 
+```
+Plz guarantee and be cooperative in sharing with me a fueled scooter and it's keys, in the interest of me studying for longer hours. 
+I need it for personal use and getting water every 2nd day. 
+```
+
+
 
 In the interest of me studying longer hours, plz co-operate in scooter availability for water on demand. 
 

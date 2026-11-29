@@ -34,6 +34,7 @@
 - [ ] lilith #tasks 🛫 2026-10-02 
 - [ ] sentimentality
 - [ ] cosmic, figure
+- [ ] barbarian
 - [ ] 80
 
 

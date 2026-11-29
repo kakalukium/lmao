@@ -1,0 +1,3 @@
+https://x.com/legitimatetiger/status/2125398863951307114?a=HB5ucXzn1DFpM5n9Xus&s=19
+
+believing everything is possible is attractive. seeing synchronicities where others see coincidences is attractive. trusting that what's meant for you can find you anywhere on earth is attractive. moving like reality is fluid and magical and divinely responsive is attractive as fuck, and the universe tends to reward beautiful people with more beauty, because beauty is a frequency.

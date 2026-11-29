@@ -31,3 +31,7 @@ A weak mind - nobody cares about you if you don’t care about self not even the
 doesnt god state in the bible that if you have faith god will fight for you or is that another contradiction? so is the bible real or not?
 
 Faith without action easily becomes an excuse for procrastination. You can pray for an open door every morning, but you must still develop the courage to turn the handle when opportunity presents itself. Even divine intervention is no substitute for personal responsibility.
+
+
+---
+An goblin tied in front of horse, launching at you, and 
