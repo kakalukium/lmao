@@ -1,8 +1,8 @@
 ---
 cssclasses: ["zen-grid"]
 title: 01_Personal
-created: 2026-11-15
-updated: 2026-11-15
+created: 2026-11-29
+updated: 2026-11-29
 ---
 
 # 01_Personal
@@ -25,7 +25,9 @@ updated: 2026-11-15
 
 ### 2026
 - [[August - sep 1st]]
+- [[Nov 10th-16th]]
 - [[October 1 - 10th]]
+- [[Spider eye Dream Jan 29th]]
 - [[Untitled]]
 
 #### April 2026
@@ -42,15 +44,15 @@ updated: 2026-11-15
 - [[June 12th]]
 - [[June 1st - june 8th]]
 
-#### May 2026
-- [[May 10th - 16th]]
-- [[May 21st]]
-
 #### March 2026
 - [[21st March]]
 - [[23rd march]]
 - [[24th March]]
 - [[Timeline position hint]]
+
+#### May 2026
+- [[May 10th - 16th]]
+- [[May 21st]]
 
 ## Insights imp
 - [[About All uni friend s]]
@@ -75,6 +77,7 @@ updated: 2026-11-15
 - [[Personal finance & Boomer mindset to shoot down dreams and risk-taking in the young]]
 - [[We are under constant psychic assault from fickle liars, oath breakers and gaslighters. Ruthless means cutting through the crap, and not accepting half measures or nonsense -U]]
 - [[Whatsapp chats]]
+- [[general software engineer with AI,]]
 - [[needs money, he has to awkwardly ask his father for cash.]]
 - [[you are not going to out-discipline a bad environment. Nobody does]]
 
