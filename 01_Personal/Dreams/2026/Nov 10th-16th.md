@@ -14,3 +14,15 @@ Also remembered having a chat with a girl and her brother also intervene in betw
 
 Other dream of feel
 
+
+
+Other dream of somehow locking a beautiful girl in one room, connected to a corridor connecting 2 other rooms/areas, and then when I saw through the keyhole, somehow the locked door had opened, and she stood showing the half of her body naked, looking at me with a bit of fear, and then she transformed into an female devil, and even opened through the other doors, as I ran towards outside of the buildings footpath, and she catched hold of me at the exit gate. This layout looked similar to hitmans invitation to a part mission, atleast the footpath
+
+**Nov 25th**
+
+Met Naveen for an hangout, near that old home from, discussed about yttrium battery an dits periodic number as 39.
+
+**Nov 29th**
+A dream about playing viper, and I manage to win that round by planting it on an roof, where none could see, 
+
+Then I went to Ukraine warzone, where a bunch of chicks, where coerced into war, because they were poor

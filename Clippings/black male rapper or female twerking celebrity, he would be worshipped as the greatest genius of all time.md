@@ -176,3 +176,31 @@ https://x.com/Stopworkplacebu/status/2105802060058767379
 > **Ray4\_Freedom @Ray4\_Freedom** · [2026-10-02](https://x.com/Ray4_Freedom/status/2105810961403871561)
 > 
 > Yep and there is more.
+
+https://x.com/Stopworkplacebu/status/2125783852283281416?s=09
+
+Social sabotage is when someone tries to harm another person's social life or relationships on purpose. This can happen in many ways, such as spreading rumors excluding someone from a group or making fun of them in front of others. The goal of social sabotage is to make the
+
+---
+
+targeted person feel lonely embarrassed or rejected. It can take place in school's workplaces or even online where people can hide behind screens. Social sabotage can seriously harm someone's life and career growth.
+
+Don't participate.
+
+Learn More:
+
+https://workplacementalhealthresources.com/what-social-sabotage-and-its-connection-to-workplace-mobbing/…
+
+![Image](https://pbs.twimg.com/media/HYAWa_QXAAAHz4q?format=jpg&name=large)
+
+---
+
+## Comments
+
+> **Serenus Pandora @SerenusPandora** · [2026-11-26](https://x.com/SerenusPandora/status/2125811914211295635)
+> 
+> And making fun of you in private group chats and on Discord while secretly expressing clearly that they care about you, then they continue to humiliate you and make you appear overzealous publicly.
+
+> **Luciana MULHER,2026,68kg\_³vidence,CELIBATA7⁸⁹ @sensitiva2391\_1** · [2026-11-26](https://x.com/sensitiva2391_1/status/2125786848211460308)
+> 
+> Really

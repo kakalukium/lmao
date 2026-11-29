@@ -6,7 +6,7 @@ Then I was in an college environment, Where I was trying to join an electronic d
 
 
 October 8th, 2026
-A dream about missing an taxi to an party hosted by Chihiro, where he seems to  arrange assault rifles, and later I see an video of him playing with tamilian children and felt reoulsed, which made me to deprioritise and forget about this invite, and skip the Taxi. Dad gets angry for my forgetfulness in calling taxis, and later I get some eggs delivered, and stayed home.  
+A dream about missing an taxi to an party hosted by Chihiro, where he seems to  arrange assault rifles, and later I see an video of him playing with tamilian children and felt reoulsed, which made me to deprioritise and forget about this invite, and skip the Taxi. Dad gets angry for my forgetfulness in calling taxis, and later I get some eggs delivered, and stayed home.  And possibly even thought of mortgage payments, and my funds
 
 
 Got chased by a group of 3 dogs, while riding a scooter, And I took out the male dog, to close its mouth, and started to mutilate its mouth, to make it bleed. 
