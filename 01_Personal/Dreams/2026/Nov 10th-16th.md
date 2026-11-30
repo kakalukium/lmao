@@ -12,7 +12,7 @@ And later went downstairs, and saw everybody who were a lot retarted prozaics, h
 Other dream about going out to an educational institute on my own, met my school mates, looked at an mirror reflect me and chandan in an half filled reflection,  saw shourya, and act, and I had to act hidden for dad had arrived there, and pretend I need his help to reach Home, and rode together on his scooty. 
 Also remembered having a chat with a girl and her brother also intervene in between, and Then I leave them.
 
-Other dream of feel
+Other dream of 
 
 
 
@@ -26,3 +26,7 @@ Met Naveen for an hangout, near that old home from, discussed about yttrium batt
 A dream about playing viper, and I manage to win that round by planting it on an roof, where none could see, 
 
 Then I went to Ukraine warzone, where a bunch of chicks, where coerced into war, because they were poor
+
+**nov 30th**
+A dream about me hanging out with some shady people, 
+and an having an intruder trying to rape my mum, And I Cut his throat, and drown him, despite my mums apprehension. 

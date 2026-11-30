@@ -1,3 +1,7 @@
+---
+tags:
+  - cap
+---
 Remember, people are always ready to dispose and replace you if they finds out that you don’t have any genuine value that commands importance of any sort. It’s just how society functions. Loyalty without satisfying others self interest is a facade.
 
 

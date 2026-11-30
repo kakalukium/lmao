@@ -46,8 +46,8 @@ Employers who don’t pay enough for their employees to responsibly afford rent 
 
 > **DJ Bane @CoachellaBestie** · [2026-09-16](https://x.com/CoachellaBestie/status/2100132792244007403)
 > 
-> As soon as jobs stopped paying employees enough to afford a house, that's when people stopped working hard. There's no incentive. #Boomers just don't understand. They think we're acting entitled to ask for what they got in the 1960-1990's.
+> As soon as jobs stopped paying employees enough to afford a house, that's when people stopped working hard. There's no incentive. just don't understand. They think we're acting entitled to ask for what they got in the 1960-1990's.
 > 
-> #BoomerFatigue
+> 
 > 
 > ![Image](_attachments/HSUrpH7bIAA5JXv_17947644193041193.jpg)

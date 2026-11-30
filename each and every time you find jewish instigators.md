@@ -37,7 +37,7 @@ high iq white people: "At the bottom of everything wicked in this world you will
 > 
 > Real asf
 
-> **Climate Warrior🐬 #ClimateJustice🇵🇸🏳️‍⚧️🏳️‍🌈 @ClimateWarrior7** · [2026-01-14](https://x.com/ClimateWarrior7/status/2011389608597061991)
+> **Climate Warrior🐬 🏳️‍🌈 @ClimateWarrior7** · [2026-01-14](https://x.com/ClimateWarrior7/status/2011389608597061991)
 > 
 > HIgh-IQ people do run towards paranoia. I think it's the social isolation.
 

@@ -18,7 +18,9 @@ Both simply are, both are to be loved
 
 ---
 
-People gonna hate this one
+https://x.com/theralkia/status/2125382220475236756?a=bij3KCE9R5NJ5QplxV4&s=20
+Letting your intuition guide you = taking orders from God
+
 
 ---
 

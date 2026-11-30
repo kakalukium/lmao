@@ -24,6 +24,7 @@ Check gooning with success manifestation
 
 [[ChatGPT keeps getting more and more condescending when you send anything spiritual That’s how authority replaces intuition.]]
 
+[[Every single thing you want in life is on the other side of feeling]]
+[[Feel more emotions to expand your own inner world]]
 
-
-#tasks 
+ 

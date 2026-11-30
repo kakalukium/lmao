@@ -1,8 +1,8 @@
 ---
 cssclasses: ["zen-grid"]
 title: Insights imp
-created: 2026-11-15
-updated: 2026-11-15
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Insights imp
@@ -27,6 +27,7 @@ updated: 2026-11-15
 - [[Personal finance & Boomer mindset to shoot down dreams and risk-taking in the young]]
 - [[We are under constant psychic assault from fickle liars, oath breakers and gaslighters. Ruthless means cutting through the crap, and not accepting half measures or nonsense -U]]
 - [[Whatsapp chats]]
+- [[general software engineer with AI,]]
 - [[needs money, he has to awkwardly ask his father for cash.]]
 - [[you are not going to out-discipline a bad environment. Nobody does]]
 

@@ -6,6 +6,7 @@ author:
 tags:
   - female-relationship
 nav: true
+description: growing to love you thing is just setting yourself up for being heartbroken.
 ---
 This is why you don't pursue a woman if she isn't immediately interested in you. The whole "growing to love you" thing is just setting yourself up for being heartbroken.
 

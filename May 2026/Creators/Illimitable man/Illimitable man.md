@@ -1,8 +1,8 @@
 ---
 cssclasses: ["zen-grid"]
 title: Illimitable man
-created: 2026-11-15
-updated: 2026-11-15
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Illimitable man
@@ -13,6 +13,7 @@ updated: 2026-11-15
 - [[Back links Anyone who reframes your intensity]]
 - [[Illimitable man Tasks]]
 - [[In low trust environments, be polite and cordial, yet brief.]]
+- [[Post by @SovereignIM on X]]
 - [[Post by @TellYourSonThis on X]]
 - [[The Unemployable Man]]
 - [[The main use case for being insane (in a high functioning way, as opposed to a crash out prone psychotic way) is immunity to demoralisation.]]

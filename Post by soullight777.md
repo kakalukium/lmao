@@ -19,7 +19,7 @@ Human beings have become resources, consumers, employees, taxpayers, and numbers
 
 > **SiriusB @SiriusBShaman** · [2026-11-19](https://x.com/SiriusBShaman/status/2123504228354138452)
 > 
-> ![Image](https://pbs.twimg.com/media/HXgz1H-WUAAxbvx?format=jpg&name=large)
+> ![[images/b6c10d77c9c3da7478b8338ce438f87b_MD5.jpg]]
 
 > **KellyQutie @Trump\_Hispanics** · [2026-11-19](https://x.com/Trump_Hispanics/status/2123419256196825214)
 > 
