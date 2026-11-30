@@ -34,7 +34,7 @@ For women, it means everything if a SPECIFIC MAN buys it, takes it from them, if
 The other men can "give" sex all day long- nobody cares.
 #amiraelus
 > > 
-> > ![Image](https://pbs.twimg.com/media/HW2TRqOWgAAiksD?format=jpg&name=large)
+> > ![[images/73d64142628c4f27f85c2a494e4cc4e8_MD5.jpg]]
 > > 
 > > > **spotling @spotling** · [2026-11-11](https://x.com/spotling/status/2120520797009949069)
 > > > 
@@ -92,4 +92,4 @@ The other men can "give" sex all day long- nobody cares.
 > > > > 
 > > > > #amiraelus
 > > > > 
-> > > > ![Image](https://pbs.twimg.com/media/HW2cm3sWkAEJG-9?format=png&name=large)
+> > > > ![[images/114b6e85f4e3c7fc55b2ea1bc559e57a_MD5.png]]

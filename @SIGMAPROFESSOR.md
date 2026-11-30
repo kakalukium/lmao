@@ -1,3 +1,14 @@
+[[It's fine to be hated, but never to be pitied. Hate means they see something worth opposing. Pity means they see something beneath them]]
+
+
+---
+source: "https://x.com/SIGMAPROFESSOR/status/2124752325265047833"
+
+as a man, you have to become rich enough to attain the privileges of an average woman, and exceptional enough in your arena to command the privileges of a high value woman.
+
+---
+
+
 Love is a deliriously delectable poison. People perish from tasting it, yet spend their lives yearning for another bite.
 
 

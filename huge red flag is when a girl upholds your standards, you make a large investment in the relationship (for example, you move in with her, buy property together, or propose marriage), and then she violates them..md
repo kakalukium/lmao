@@ -2,8 +2,6 @@
 tags:
   - female-relationship
 ---
-
-
 https://x.com/i/status/2077719240191127917
 
 A huge red flag is when a girl upholds your standards, you make a large investment in the relationship (for example, you move in with her, buy property together, or propose marriage), and then she violates them.

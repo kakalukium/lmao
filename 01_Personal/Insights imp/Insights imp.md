@@ -1,9 +1,4 @@
----
-cssclasses: ["zen-grid"]
-title: Insights imp
-created: 2026-11-30
-updated: 2026-11-30
----
+
 
 # Insights imp
 - [[About All uni friend s]]

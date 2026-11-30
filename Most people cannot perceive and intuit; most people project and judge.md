@@ -25,6 +25,58 @@ Most people cannot perceive and intuit; most people project and judge
 
 ---
 
+
+---
+source: "https://x.com/theralkia/status/2125382220475236756"
+published: 2026-11-25
+author:
+  - "[[@theralkia]]"
+---
+Letting your intuition guide you = taking orders from God
+
+---
+
+## Comments
+
+> **Sam M @broescalatethis** · [2026-11-25](https://x.com/broescalatethis/status/2125447311052701886)
+> 
+> If we truly are crafted in God’s image, then this makes perfect sense
+
+> **♪ @librxrian** · [2026-11-25](https://x.com/librxrian/status/2125406204893515873)
+> 
+> True
+
+> **SolarMiasma @SolarMiasma** · [2026-11-27](https://x.com/SolarMiasma/status/2126205665526133029)
+> 
+> A camel, a lion, then a child.
+> 
+> Ideally, I'd like to play and co-create with God.
+> 
+> But still need my rebellious stage to not get consumed by the half-dead.
+
+> **Chef Ilies Bondon @IliesBondon** · [2026-11-25](https://x.com/IliesBondon/status/2125383237971452308)
+> 
+> You can’t tell the fat fuck to follow his intuition about the chocolate cake
+> 
+> Him who has ears let him hear
+
+> **Lucid @SenpaiiLucid** · [2026-11-25](https://x.com/SenpaiiLucid/status/2125391522967220466)
+> 
+> Damn consciousness got a management department too? 😆
+
+> **Alen @alen\_clarence** · [2026-11-25](https://x.com/alen_clarence/status/2125397764121280855)
+> 
+> Amen
+
+> **XRP MEME LOVE @XRPMEMELOVE** · [2026-11-25](https://x.com/XRPMEMELOVE/status/2125447517118898197)
+> 
+> Into wishing!
+
+> **ERP.AI @ERPdotAI** ·
+> 
+> With ERP AI, you just describe what you want. AI turns it into a working system with UI, backend, and logic included.
+> 
+> [Download](https://proto.erp.ai/download/?utm_source=x&utm_medium=paid_social&utm_campaign=ads_2&utm_content=a2&twclid=2dutuk4xg7umadyur4l9abegr)
 ## Comments
 
 > **Mathew Hill @shirtNtye** · [2026-06-18](https://x.com/shirtNtye/status/2067396894951870585)

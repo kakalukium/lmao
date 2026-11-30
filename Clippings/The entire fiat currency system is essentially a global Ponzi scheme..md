@@ -31,13 +31,13 @@ And then have the audacity to lecture you on controlling and balancing your hous
 > > > 
 > > > Same concept as Bitcoin - digital money used
 > > > 
-> > > ![Image](https://pbs.twimg.com/media/HV31zt5bMAA8BRA?format=jpg&name=large)
+> > > ![[images/9b110cfc87144e2b1a7f511b3e624c38_MD5.jpg]]
 
 > **Inner\_Light ✨️ @Inner\_Light369** · [2026-11-01](https://x.com/Inner_Light369/status/2116937539554529620)
 > 
 > The root of all evil lies in 'their' worthless paper, which is 'printed' out of thin air and based solely on manipulation and trust. We are the ones who give value to this 'nothing' in the first place—even though we (our energy, just like animals and nature) are priceless.
 > 
-> ![Image](https://pbs.twimg.com/media/HWDfdqkX0AEz0FD?format=jpg&name=large) ![Image](https://pbs.twimg.com/media/HWDfeHrW4AA1M6-?format=jpg&name=large)
+> ![[images/9dbaa8a98cc67550be25f2ba5571899d_MD5.jpg]]![[images/bb41e15a84979b637e091744e46ad663_MD5.jpg]]
 
 > **Alexander the GOAT @3267Tonlon** · [2026-11-01](https://x.com/3267Tonlon/status/2116940773140967718)
 > 

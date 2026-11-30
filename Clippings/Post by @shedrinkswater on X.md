@@ -3,7 +3,7 @@ source: "https://x.com/shedrinkswater/status/2104973164141064642"
 ---
 ---
 source: "https://x.com/shedrinkswater/status/2104996992158257344"
----
+
 Highly ambitious men need women who can love them through the times when they must disappear into themselves to unlock the next threshold of their becoming.
 
 Such men are rarely chasing success alone. they want psychic expansion, spiritual transformation, mastery, financial
@@ -14,7 +14,7 @@ Such men are rarely chasing success alone. they want psychic expansion, spiritua
 > 
 > Such men are rarely chasing success alone. they want psychic expansion, spiritual transformation, mastery, financial
 > 
-> ![Image](_attachments/HTZzh8_aYAA72Tz_17947644340352316.jpg)
+> ![Image|430](_attachments/HTZzh8_aYAA72Tz_17947644340352316.jpg)
 
 ---
 

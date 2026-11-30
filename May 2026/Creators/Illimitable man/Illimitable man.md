@@ -1,9 +1,4 @@
----
-cssclasses: ["zen-grid"]
-title: Illimitable man
-created: 2026-11-30
-updated: 2026-11-30
----
+
 
 # Illimitable man
 - [[A man who ignores a woman’s beauty intrigues her]]

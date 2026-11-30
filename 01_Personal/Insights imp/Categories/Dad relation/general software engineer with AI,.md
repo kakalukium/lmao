@@ -11,7 +11,7 @@ Safe to assume the only devs getting such jobs are very experienced ones. You ne
 > 
 > Open mobile and front-end engineers jobs have been nearly halved in the past year! x.com/lennysan/statu…
 > 
-> ![Image](https://pbs.twimg.com/media/HW1E6aLXIAATC7B?format=jpg&name=large) ![Image](https://pbs.twimg.com/media/HWy1FyYaMAA7rVs?format=jpg&name=large)
+> ![[images/5557d5907a8a91890b8c863a33c28a0f_MD5.jpg]]![[images/21f755c2c1a2b45b24e0fe7f8cb0fadf_MD5.jpg]]
 
 ---
 

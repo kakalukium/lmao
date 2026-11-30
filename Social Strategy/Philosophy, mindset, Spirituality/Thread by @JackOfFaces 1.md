@@ -8,7 +8,7 @@ We enforce the most logical outcome just by looking. But only if we're there to 
 
 > 2025-07-04
 > 
-> The observer effect, therefore, does not mean that how you feel affects molecular structure but something even more profound.
+> The observer effect, therefore, does not mean that how you feel affects molecular sstructure but something even more profound.
 > 
 > It implies that our brains, by default, force matter out of its quantum state and grounds it into its most probable form.
 > 

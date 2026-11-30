@@ -1,5 +1,7 @@
 ```
 keep scooter parked and its keys outside of your room. I need it to get water.
+Please co-operate in keeping scooter available every second day, for water refilling.
+This also helps study for longer hours. 
 ```
 
 ```
@@ -9,7 +11,8 @@ I need it for personal use and getting water every 2nd day.
 
 
 
-In the interest of me studying longer hours, plz co-operate in scooter availability for water on demand. 
+Please co-operate in keeping scooter available every second day, for water refilling.
+This also helps study for longer hours. 
 
 [[Whatsapp log 9•6]]
 
