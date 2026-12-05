@@ -1,8 +1,8 @@
 ---
-cssclasses: ["zen-grid"]
+cssclasses: []
 title: Philosophy, mindset, Spirituality
-created: 2026-11-29
-updated: 2026-11-29
+created: 2026-12-05
+updated: 2026-12-05
 ---
 
 # Philosophy, mindset, Spirituality

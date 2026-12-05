@@ -1,4 +1,9 @@
-
+---
+cssclasses: []
+title: Illimitable man
+created: 2026-12-05
+updated: 2026-12-05
+---
 
 # Illimitable man
 - [[A man who ignores a woman’s beauty intrigues her]]
