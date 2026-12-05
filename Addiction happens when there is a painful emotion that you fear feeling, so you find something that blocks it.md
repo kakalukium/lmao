@@ -172,15 +172,6 @@ What else?
 > 
 > Imho no belief system should be just copied. You try one, you begin to notice its flaws, you keep the parts that serve you well and then move on.
 
-> **ICICI Bank @ICICIBank** ·
-> 
-> Are you an NRI who has income source in India while living
-> 
-> abroad？
-> 
-> The Non-Resident Ordinary (NRO) Account is a rupee denominated bank account which allows NRIs to deposit income earned in India such as rents, dividends, pensions, gifts, or sale proceeds.
-> 
-> T&C Apply
 
 > **meowl2\_1\_1 @Me\_owlspam** · [2026-09-22](https://x.com/Me_owlspam/status/2102370004226490761)
 > 

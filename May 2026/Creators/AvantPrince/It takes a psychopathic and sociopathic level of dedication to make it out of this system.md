@@ -1,0 +1,13 @@
+It takes a psychopathic and sociopathic level of dedication to make it out of this system, you cant just want it enough to try when its convenient, if you want to be immense, top 0.0001% you have to push yourself to places that are not human 
+
+The sheer intensity of self command, the willingness to become indifferent to distraction, social approval, temporary discomfort and the endless invitations to dilute your own potential, delay gratification, cut costs, focus explicitly on a tiny number of variables for a fixed period of time, to not even entertain the possibility it can be any other way, you have to want it more than anyone else with an obsession that borders on madness, you're adapting whilst they're resting, dude is chilling with his girlfriend cuddling, you are in the trenches scheming more upward mobility, whilst they're complaining your hunting for edges and scanning relentlessly for your next advantage
+
+You have to become extraordinarily selective about what receives access to your mind, your time, your energy and your future. Most people are not defeated by one catastrophic event, they are slowly yet surely disassembled by a thousand small concessions, weak friendships, poor financial decisions, fragmented attention, cheap pleasures, emotional volatility and years spent negotiating with standards they already know they must uphold daily relentlessly
+
+Treat life as an integrated system, protect biology, sharpen judgement, accumulating capital, building competence and refuse to allow temporary emotional states to govern permanent decisions
+
+Even when you're winning you have to be violently honest about where you are slacking and where you are losing momentum, even 30 minutes a day over a year is 182.5 hours, or about 4.5 full time work weeks, you must push harder and you must enjoy the process of knowing you are willing to go further than the next man,I can take more pain than you I can forget my emotions quicker and more repeatedly than you can, my decisions are more objective than yours are, I will outlast you in spirit and action
+
+There is something almost frightening about the individual who can sustain intelligent effort for years without requiring the world to continually reassure him that victory is coming
+
+He is not merely working harder, he is becoming increasingly difficult to interrupt, corrupt, discourage or disorganise repeatedly to turn his spirit, mind and soul into one organised system of task decimation for a broader task of fuliflling the committment he made to himself many nights ago
